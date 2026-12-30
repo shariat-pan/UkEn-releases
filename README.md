@@ -2,6 +2,7 @@
 
 **UkEn** *(«you can»)* — легкий tray-застосунок для Windows 10/11, який автоматично виправляє текст, набраний у неправильній розкладці клавіатури (**українська / англійська / російська**), без підвисань вводу.
 
+> 🌐 **[Офіційний сайт проєкту](https://shariat-pan.github.io/UkEn-releases/)**  
 > 📥 **[Завантажити останній реліз (v2.0.2)](https://github.com/shariat-pan/UkEn-releases/releases/latest)**  
 > 📋 **[Історія змін (Changelog)](./CHANGELOG.md)**
 
