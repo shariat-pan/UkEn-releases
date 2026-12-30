@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Політика конфіденційності — UkEn</title>
+  <meta name="description" content="Політика конфіденційності утиліти UkEn для Windows 10/11." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --base: #ffffff;
+      --base-alt: #f7faf8;
+      --base-footer: #fafbfa;
+      --ink: #0f1512;
+      --text-soft: #5a635e;
+      --text-muted: #646d68;
+      --line: #e9ece9;
+      --line-strong: #d5dcd7;
+      --accent: #1a7a50;
+      --accent-hover: #135f3e;
+      --accent-tint: #f1f8f4;
+      --font-display: "Space Grotesk", "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --font-body: "Manrope", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --max-w: 1180px;
+      --pad-x: 28px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--base);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: clamp(14px, 0.875rem + ((1vw - 3.2px) * 0.233), 16px);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+    .container { max-width: var(--max-w); margin: 0 auto; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--base);
+      border-bottom: 1px solid var(--line);
+      padding: 0 var(--pad-x);
+    }
+    .header-inner {
+      height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+    }
+    .logo-text {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+    .logo-text span { color: var(--accent); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 11px;
+      border: 1px solid var(--line-strong);
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.2;
+      transition: border-color 0.18s ease, color 0.18s ease;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--accent-tint);
+      border: 1px solid var(--line);
+      color: var(--accent-hover);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    main {
+      padding: clamp(44px, 6vw, 76px) var(--pad-x);
+    }
+    .article {
+      max-width: 780px;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(30px, 4vw, 44px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--base-alt);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .card h2 { margin-top: 0; }
+    p, li { color: var(--text-soft); }
+    ul { padding-left: 20px; margin: 10px 0 0; }
+    li { margin-bottom: 8px; }
+    .en-box {
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--line);
+    }
+
+    .site-footer {
+      background: var(--base-footer);
+      border-top: 1px solid var(--line);
+      padding: 28px var(--pad-x);
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    @media (max-width: 680px) {
+      :root { --pad-x: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="logo" aria-label="UkEn — на головну">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <polygon points="0,0 26,0 0,26" fill="#0c0e10" />
+          <polygon points="26,0 26,26 0,26" fill="#1e9d57" />
+        </svg>
+        <span class="logo-text">Uk<span>En</span></span>
+      </a>
+      <a href="./" class="btn">← На головну</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <article class="article">
+        <span class="eyebrow">Privacy Policy • UkEn</span>
+        <h1>Політика конфіденційності</h1>
+        <p class="meta">Останнє оновлення: 30 грудня 2026 року</p>
+
+        <div class="card">
+          <h2>Головне коротко</h2>
+          <p>UkEn не збирає, не зберігає на зовнішніх серверах і не продає ваші персональні дані, набраний текст, паролі або вміст буфера обміну.</p>
+        </div>
+
+        <h2>1. Локальна обробка вводу</h2>
+        <p>Автоматичне виправлення розкладки (українська, англійська, російська), сніпети автозаміни, самонавчання та правила винятків працюють виключно локально на вашому комп'ютері під Windows.</p>
+
+        <h2>2. Поля паролів і винятки</h2>
+        <p>UkEn автоматично ігнорує системні поля вводу паролів. Додатково ви можете вимкнути роботу утиліти у будь-якому застосунку або грі.</p>
+
+        <h2>3. Дані на вашому ПК</h2>
+        <p>Усі налаштування, власні сніпети, винятки та (якщо ви увімкнули логування) діагностичні логи зберігаються локально у вашому профілі Windows та не відправляються автоматично. Вивантаження логів виконується лише вручну за вашою дією.</p>
+
+        <h2>4. AI-перекладач (за бажанням)</h2>
+        <ul>
+          <li>Функція AI-перекладу не активна, поки ви самостійно не вкажете API-ключ або адресу локальної моделі (наприклад, Ollama).</li>
+          <li>Усі API-ключі шифруються локально засобами Windows DPAPI для поточного користувача.</li>
+          <li>Коли ви ініціюєте переклад, текст або скріншот надсилається напряму до обраного вами провайдера AI (OpenAI, Google Gemini або OpenAI-сумісний сервіс), і регулюється політикою конфіденційності цього провайдера.</li>
+        </ul>
+
+        <h2>5. Перевірка оновлень</h2>
+        <p>Перевірка нових версій (якщо використовується) звертається до публічного репозиторію релізів на GitHub без передавання персональної інформації чи вмісту вашого вводу.</p>
+
+        <h2>6. Контакти</h2>
+        <p>З питань конфіденційності або безпеки створіть звернення у розділі <a href="https://github.com/shariat-pan/UkEn-releases/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.</p>
+
+        <section class="en-box" lang="en">
+          <span class="eyebrow">English Summary</span>
+          <h2>Privacy Policy Summary</h2>
+          <p>UkEn processes keyboard layout correction, snippets, rules, and learning strictly offline on your Windows device. It does not collect, sell, or transmit your keystrokes, passwords, or clipboard contents to developer servers.</p>
+          <ul>
+            <li>Password input fields are ignored automatically.</li>
+            <li>User settings, snippets, exceptions, and optional diagnostic logs stay locally in your Windows user profile.</li>
+            <li>Optional AI translation is off until you configure your own API key or local endpoint. API keys are encrypted locally using Windows DPAPI. When you trigger a translation, only the text or image you submit is sent directly to the provider you chose (subject to that provider's privacy policy).</li>
+            <li>Contact: <a href="https://github.com/shariat-pan/UkEn-releases/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 UkEn.</div>
+      <div><a href="./">Повернутися на головну сторінку UkEn</a></div>
+    </div>
+  </footer>
+</body>
+</html>
